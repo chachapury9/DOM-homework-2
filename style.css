@@ -1,0 +1,17 @@
+#gallery {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+
+.image {
+  width: 500px;
+  height: 300px;
+  padding: 5px;
+  background-color: black;
+  border-radius: 17px;
+}
+
+.image:hover {
+  background-color: gainsboro;
+}
